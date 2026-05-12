@@ -18,6 +18,17 @@ This project is an ongoing Optical Character Recognition (OCR) pipeline for Viet
 - Designed configuration and utility modules for flexible deployment.
 - Created scripts and notebooks for data processing and evaluation.
 
+## Example Output
+
+The pipeline produces both visual and structured outputs:
+
+- **Visual output:** Detected text regions are highlighted and saved as images (see `output/45_tthcm_vietOCR_res_img.jpg`).
+- **Unwarped image:** The processed, rectified image is saved as `output/final_unwarped.jpg`.
+- **Recognized text:** Results are saved in JSON format, e.g. `output/45_tthcm_res.json`.
+
+Sample visualization:
+![Sample OCR Output](output/45_tthcm_vietOCR_res_img.jpg)
+
 ## Status
 
 - Ongoing: Actively developing and improving model accuracy and pipeline robustness.
