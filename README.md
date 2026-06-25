@@ -1,4 +1,4 @@
-# VN-Digitize-AI-engine (Ongoing)
+# VN-Digitize-AI-engine
 
 This project is an ongoing Optical Character Recognition (OCR) pipeline for Vietnamese documents. It integrates layout analysis, text detection, and text recognition using deep learning models (ONNX, PyTorch) and custom post-processing.
 
@@ -29,9 +29,4 @@ The pipeline produces both visual and structured outputs:
 Sample visualization:
 ![Sample OCR Output](output/45_tthcm_vietOCR_res_img.jpg)
 
-## Status
-
-- Ongoing: Actively developing and improving model accuracy and pipeline robustness.
-
----
 For more details, see the code and documentation in each module.
