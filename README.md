@@ -12,11 +12,8 @@ This project is an ongoing Optical Character Recognition (OCR) pipeline for Viet
 
 ## My Contributions
 
-- Built and integrated the full OCR pipeline (preprocessing, detection, recognition, postprocessing).
-- Developed and optimized layout and text recognition modules.
-- Implemented ONNX model inference for high performance.
+- Implement and integrated the full OCR pipeline (preprocessing, detection, recognition, postprocessing).
 - Designed configuration and utility modules for flexible deployment.
-- Created scripts and notebooks for data processing and evaluation.
 
 ## Example Output
 
